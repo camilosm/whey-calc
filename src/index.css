@@ -1,0 +1,9 @@
+/* Colored page background; cards stay solid on top of it. */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6366f1 0%, #06b6d4 100%) fixed;
+}
+
+[data-bs-theme='dark'] body {
+  background: linear-gradient(135deg, #1e1b4b 0%, #164e63 100%) fixed;
+}
