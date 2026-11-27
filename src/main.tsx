@@ -4,7 +4,7 @@ import 'bootstrap/dist/css/bootstrap.min.css'
 import './index.css'
 import App from './App.tsx'
 
-// Follow the OS light/dark preference using Bootstrap's built-in color modes.
+// follow the OS light/dark preference using Bootstrap's built-in color modes
 const dark = window.matchMedia('(prefers-color-scheme: dark)')
 const applyTheme = () =>
   document.documentElement.setAttribute('data-bs-theme', dark.matches ? 'dark' : 'light')
